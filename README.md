@@ -5,7 +5,7 @@ float[] starX = new float[numberOfStars];
 float[] starY = new float[numberOfStars];
 float[] starSize = new float[numberOfStars];
 
-// SOLAR SYSTEM
+
 int numberOfPlanets = 8;
 
 String[] planetNames = {
@@ -46,12 +46,12 @@ color[] planetColors = new color[numberOfPlanets];
 
 int selectedPlanet = -1;
 
-// SUN
+
 float sunX;
 float sunY;
 float sunSize = 55;
 
-// ASTRONAUT 
+ 
 float playerX = 450;
 float playerY = 620;
 
@@ -67,18 +67,18 @@ boolean sunSelected = false;
 
 String statusMessage = "Explore space and discover the planets!";
 
-// SHOOTING STARS
+
 int numberOfShootingStars = 4;
 
 float[] shootingX = new float[numberOfShootingStars];
 float[] shootingY = new float[numberOfShootingStars];
 float[] shootingSpeed = new float[numberOfShootingStars];
 
-// BG THEME
+
 int galaxyTheme = 1;
 
 
-// SETUP
+
 void setup() {
   size(900, 700);
 
@@ -91,7 +91,7 @@ void setup() {
 }
 
 
-// MAIN DRAW
+
 void draw() {
 
   drawGalaxyBackground();
@@ -111,7 +111,7 @@ void draw() {
 }
 
 
-// INITIALIZE STARS
+
 void initializeStars() {
 
   for (int i = 0; i < numberOfStars; i++) {
@@ -123,7 +123,7 @@ void initializeStars() {
 }
 
 
-// INIT PLANETS
+
 void initializePlanets() {
 
   planetColors[0] = color(160, 150, 140);
@@ -141,7 +141,7 @@ void initializePlanets() {
 }
 
 
-// INIT SHOOTING STARS
+
 void initializeShootingStars() {
 
   for (int i = 0; i < numberOfShootingStars; i++) {
@@ -154,7 +154,7 @@ void initializeShootingStars() {
 }
 
 
-// BG
+
 void drawGalaxyBackground() {
 
   if (galaxyTheme == 1) {
@@ -171,7 +171,7 @@ void drawGalaxyBackground() {
 }
 
 
-// NEBULA
+
 void drawNebula() {
 
   noStroke();
@@ -205,7 +205,7 @@ void drawNebula() {
 }
 
 
-// UPD AND DRAW STARS
+
 void updateAndDrawStars() {
 
   for (int i = 0; i < numberOfStars; i++) {
@@ -230,7 +230,7 @@ void updateAndDrawStars() {
 }
 
 
-// DRAW ORBITS
+
 void drawOrbits() {
 
   noFill();
@@ -260,7 +260,7 @@ void drawOrbits() {
 }
 
 
-// DRAW SUN
+
 void drawSun() {
 
   noStroke();
@@ -295,7 +295,7 @@ void drawSun() {
 }
 
 
-// UPDATE AND DRAW PLANETS
+
 void updateAndDrawPlanets() {
 
   for (int i = 0; i < numberOfPlanets; i++) {
@@ -308,7 +308,7 @@ void updateAndDrawPlanets() {
     planetY[i] = sunY +
       sin(planetAngle[i]) * orbitRadius[i];
 
-    // Check astronaut distance
+    
     float distanceToPlayer = dist(
       playerX, playerY,
       planetX[i], planetY[i]
@@ -316,7 +316,7 @@ void updateAndDrawPlanets() {
 
     boolean nearby = distanceToPlayer < 85;
 
-    // Planet glow
+    
     noStroke();
     fill(planetColors[i], 45);
 
@@ -327,7 +327,7 @@ void updateAndDrawPlanets() {
       planetSize[i] * 2.5
     );
 
-    // Saturn rings
+    
     if (i == 5) {
 
       noFill();
@@ -344,7 +344,7 @@ void updateAndDrawPlanets() {
       noStroke();
     }
 
-    // Planet body
+    
     fill(planetColors[i]);
 
     ellipse(
@@ -354,7 +354,7 @@ void updateAndDrawPlanets() {
       planetSize[i]
     );
 
-    // Highlight nearby or selected planets
+    
     if (nearby || selectedPlanet == i) {
 
       noFill();
@@ -374,7 +374,6 @@ void updateAndDrawPlanets() {
 }
 
 
-// UPD ASTRONAUT MOVEMENTS
 void updatePlayer() {
 
   float dx = 0;
@@ -396,7 +395,7 @@ void updatePlayer() {
     dx += 1;
   }
 
-  // Normalize diagonal movement
+  
   float movementLength = sqrt(dx * dx + dy * dy);
 
   if (movementLength > 0) {
@@ -414,53 +413,52 @@ void updatePlayer() {
 }
 
 
-// DRAW ASTRONAUT
 void drawAstronaut() {
 
   pushMatrix();
 
   translate(playerX, playerY);
 
-  // Backpack
+  
   noStroke();
   fill(110, 130, 160);
   rect(-15, -2, 9, 22, 4);
 
-  // Legs
+  
   stroke(210);
   strokeWeight(4);
 
   line(-5, 12, -8, 22);
   line(5, 12, 8, 22);
 
-  // Arms
+  
   line(-7, 0, -16, 7);
   line(7, 0, 16, 7);
 
-  // Body
+  
   noStroke();
   fill(230);
   rect(0, 4, 20, 23, 6);
 
-  // Suit detail
+  
   fill(60, 170, 255);
   rect(0, 3, 8, 10, 2);
 
-  // Helmet
+ 
   fill(240);
   ellipse(0, -11, 27, 27);
 
-  // Visor
+  
   fill(20, 45, 85);
   ellipse(0, -11, 19, 18);
 
-  // Visor reflection
+  
   fill(100, 210, 255);
   ellipse(-5, -15, 5, 4);
 
   popMatrix();
 
-  // Player label
+  
   fill(255);
   textAlign(CENTER);
   textSize(11);
@@ -471,7 +469,7 @@ void drawAstronaut() {
 }
 
 
-// DRAW SHOOTING STARS
+
 void drawShootingStars() {
 
   for (int i = 0; i < numberOfShootingStars; i++) {
@@ -501,7 +499,6 @@ void drawShootingStars() {
 }
 
 
-// INTERFACE
 void drawInterface() {
 
   fill(255);
@@ -515,7 +512,7 @@ void drawInterface() {
   text("Click a nearby planet to explore it.", 20, 72);
   text("Press 1, 2, or 3 to change the theme.", 20, 91);
 
-  // Information panel
+  
   fill(15, 10, 45, 230);
   rect(20, height - 125, 440, 105, 12);
 
@@ -570,7 +567,7 @@ void drawInterface() {
 }
 
 
-// MOUSE INPUT
+
 void mousePressed() {
 
   // Check if the Sun was clicked
@@ -601,7 +598,7 @@ void mousePressed() {
     return;
   }
 
-  // Check if a planet was clicked
+  
   for (int i = 0; i < numberOfPlanets; i++) {
 
     float clickDistance = dist(
@@ -633,7 +630,7 @@ void mousePressed() {
     }
   }
 
-  // Clicked empty space
+  
   selectedPlanet = -1;
   sunSelected = false;
 
@@ -641,7 +638,7 @@ void mousePressed() {
 }
 
 
-// KEYBOARD INPUT
+
 void keyPressed() {
 
   // Movement
@@ -661,7 +658,7 @@ void keyPressed() {
     moveRight = true;
   }
 
-  // Arrow keys
+  
   if (key == CODED) {
 
     if (keyCode == UP) {
@@ -681,7 +678,7 @@ void keyPressed() {
     }
   }
 
-  // Galaxy themes
+  
   if (key == '1') {
     galaxyTheme = 1;
   }
@@ -696,7 +693,7 @@ void keyPressed() {
 }
 
 
-// STOP MOVEMENT WHEN KEY IS RELEASED
+
 void keyReleased() {
 
   if (key == 'w' || key == 'W') {
