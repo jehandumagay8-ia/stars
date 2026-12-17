@@ -63,11 +63,14 @@ Main Solar System
 
 Planet Information
 
-[Insert screenshot here]
+<img width="1122" height="868" alt="image" src="https://github.com/user-attachments/assets/feb5946b-8934-448f-943c-a344429dd7a9" />
+
 
 Different Galaxy Themes
+<img width="1131" height="872" alt="image" src="https://github.com/user-attachments/assets/97397d46-0d8f-45e4-919d-90856995297b" />
 
-[Insert screenshot here]
+<img width="1122" height="868" alt="image" src="https://github.com/user-attachments/assets/54453fc8-8986-4b03-87dd-def5a54918aa" />
+
 
 Conclusion
 
