@@ -1,86 +1,77 @@
-
-Solar Explorer
+Solar System Explorer
 
 Project Description
 
-Astronaut Solar Explorer is a simple interactive solar system project made using Processing. It shows the eight planets revolving around the Sun, an astronaut moving around space, and shooting stars passing through the galaxy.
+Solar System Explorer is an interactive space-themed project created using Processing. It shows the eight planets orbiting around the Sun, together with moving stars and shooting stars. It also includes an astronaut that players can control while exploring space.
 
-The user can control the astronaut using the WASD keys or arrow keys. They can also click on the planets to see their names and some basic information about them. The project also has three different galaxy themes that can be changed by pressing the number keys 1, 2, and 3.
-
-This project is made to show how programming can be used to create animations and simple interactive activities.
+The project allows users to discover basic information about each planet and enjoy a simple space exploration experience.
 
 Objectives
 
-To learn how to create animations using Processing.
-To understand how variables and arrays work.
-To learn how to move objects on the screen.
-To show how the planets revolve around the Sun.
-To practice using loops and if-else statements.
-To create a simple astronaut that users can control.
-To learn basic information about the eight planets.
-To make the project more interesting by adding different galaxy themes.
+To create a simple animation of the solar system.
+To show the eight planets revolving around the Sun.
+To learn basic information about each planet.
+To apply programming concepts such as arrays, loops, variables, conditions, and functions.
+To create an interactive space environment using Processing.
+To practice using animation and keyboard or mouse interactions.
 
 
 Programming Language and Software Used
 
-Programming Language: Java
+Programming Language: Java (Processing)
 Software: Processing IDE
+
+
+Features
+
+Moving Stars: Displays 200 stars moving across the background.
+Shooting Stars: Shows shooting stars moving across the screen.
+Eight Planets: Displays Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.
+Planet Orbits: Each planet moves around the Sun at a different speed.
+Planet Information: Provides short descriptions about the planets.
+Astronaut Character: Allows the player to explore the space environment.
+Galaxy Themes: Offers different background themes.
+Sun Selection: Includes an interactive Sun selection feature.
 
 
 Controls and Instructions
 
-Astronaut Movement:
-
-W – Move Up
-S – Move Down
-A – Move Left
-D – Move Right
-Arrow Keys – Move the astronaut
+Run the program using Processing IDE.
+Explore the solar system using the astronaut.
+Move around the space environment using the movement controls.
+Select planets to discover information about them.
+Explore the different galaxy themes.
 
 
-Planet Exploration:
-
-Click on a planet to see its information.
-Move the astronaut closer to a planet before exploring it.
-Click on the Sun to see its information.
-
-
-Galaxy Themes:
-
-Press 1 – Purple and Blue Theme
-Press 2 – Teal Theme
-Press 3 – Red and Pink Theme
-
-
-How to Run the Program:
-
-Open Processing IDE.
-Open the project code.
-Click the Run button.
-Use the keyboard to move the astronaut.
-Explore the planets by clicking on them.
-Press 1, 2, or 3 to change the background theme.
-
+Note: Confirm the exact keyboard and mouse controls based on your complete code.
 
 Group Members
 
-Name of Member 1
-Name of Member 2
-Name of Member 3
-Name of Member 4
-
+Maria Alleiyana Jec P. Banal
+Janelle N. Gocela
+Jehan G. Dumagay
 
 Screenshots
 
-Insert screenshots of the running program here.
+Add screenshots of your finished project below.
 
-Main solar system view
-Astronaut moving around space
-Planet information displayed on the screen
-Different galaxy themes
-Shooting stars in the background
+Main Solar System
+
+<img width="1128" height="906" alt="image" src="https://github.com/user-attachments/assets/ad221a61-580d-414e-87d2-d1942e96c295" />
 
 
-Expected Output
 
-The expected output is an interactive solar system where the planets move around the Sun and the astronaut can travel around space. Users can also explore the planets, read their information, and change the background themes. The shooting stars and moving stars make the project look more like outer space.
+Planet Information
+
+[Insert screenshot here]
+
+Different Galaxy Themes
+
+[Insert screenshot here]
+
+Conclusion
+
+This project helped us understand how programming can be used to create animations and interactive applications. We learned how to use arrays, loops, conditions, and functions while creating our own solar system. It was also a fun way to explore the planets and improve our coding skills.
+
+
+
